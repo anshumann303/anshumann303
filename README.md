@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hello 👋<br>Nice to meet you, I’m Anshuman Lawankar.<br><br>
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
