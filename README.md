@@ -1,5 +1,9 @@
 # 💫 About Me:
-Hi 👋<br>Nice to meet you, I’m Anshuman Lawankar.<br><br>🎓 Information Technology undergraduate at Sipna College of Engineering & Technology (2024–2027)<br>💻 Passionate about Web Development, Full-Stack Projects, and AI-driven applications<br>🔍 Currently building projects with React, JavaScript, and modern developer tools<br><br>📊 Love working on real-world projects like AI resume analyzers and e-commerce systems<br><br>🎥 Tech Content Creator — I create short-form content (Reels) on coding, software development, and AI<br>⚡ Fun fact: When I’m not coding, I’m probably gaming with friends 🎮<br><br>📫 Reach me at:<br><br>LinkedIn: https://www.linkedin.com/in/anshuman-lawankar-1ba702339/<br><br>GitHub: https://github.com/anshumann303<br><br>Email: lawankaranshuman@gmail.com<br><br>Instagram: @anshuman.json and @anshumann.1
+Hello 👋<br>Nice to meet you, I’m Anshuman Lawankar.<br><br>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<p align="center" color="#36BCF7FF"><img src="https://readme-typing-svg.herokuapp.com/?lines=I%27m+a+Full+Stack+Developer"></p>
+🎓 Information Technology undergraduate at Sipna College of Engineering & Technology (2024–2027)<br>💻 Passionate about Modern Web Development and AI-driven web applications<br>🔍 Currently building projects with React.js, JavaScript, and AI tools<br><br>📊 Love working on real-world projects like AI resume analyzers and AI video Assistants <br><br>🎥 Tech Content Creator — I create short-form content (Reels) on coding, software development, and AI<br>⚡ Fun fact: When I’m not coding, I’m probably hiking on mountains <br><br>📫 Reach me at:<br><br>LinkedIn: https://www.linkedin.com/in/anshuman-lawankar-1ba702339/<br><br>GitHub: https://github.com/anshumann303<br><br>Email: lawankaranshuman@gmail.com<br><br>Instagram: @anshuman.json and @anshumann.1
 
 
 ## 🌐 Socials:
@@ -12,14 +16,15 @@ Hi 👋<br>Nice to meet you, I’m Anshuman Lawankar.<br><br>🎓 Information Te
 ![](https://streak-stats.demolab.com/?user=anshumann303&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=anshumann303&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![]([![trophy](https://github-profile-trophy.vercel.app/?username=anshumann303)](https://github.com/ryo-ma/github-profile-trophy))
+### 🏆 GitHub Trophies
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<a href="https://github-trophies.vercel.app/?username=lucthienphong1120" target="_blank">
+  <img src="https://github-trophies.vercel.app/?username=lucthienphong1120&theme=radical&margin-w=4&margin-h=4">
+</a>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=anshumann303&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=anshumann303&icon=0&color=0)](https://visitcount.itsvg.in)
